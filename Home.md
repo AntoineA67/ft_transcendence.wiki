@@ -1,4 +1,14 @@
 ## ft_transcendence wiki!
 
+Les variables d'environement du projet : 
 
-![alligator](https://github.com/AntoineA67/ft_transcendence/assets/33452668/dbc4e0b9-ed78-4687-870c-d8de74c38ce8)
+```
+ENV=dev
+ENVPATH=.
+
+POSTGRES_HOST=db
+POSTGRES_PORT=5432
+POSTGRES_USERNAME=postgres
+POSTGRES_PASSWORD=db-frknz
+POSTGRES_NAME=transcendence
+``` 
