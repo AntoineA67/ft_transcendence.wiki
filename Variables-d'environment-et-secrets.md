@@ -1,6 +1,4 @@
-## ft_transcendence wiki!
-
-Les variables d'environement du projet : 
+### Variables d'environment
 
 ```
 ENV=dev
@@ -13,7 +11,7 @@ POSTGRES_PASSWORD=db-frknz
 POSTGRES_NAME=transcendence
 ``` 
 
-Les secrets de l'app 42
+### Les secrets de l'app 42
 
 ```
 uid
