@@ -16,3 +16,6 @@
 ### Diagramme d'entitées : 
 
 ![Screenshot from 2023-07-26 19-27-20](https://github.com/AntoineA67/ft_transcendence/assets/49170768/257ba573-879b-420c-bab6-031260ae8a39)
+
+### Maquette : 
+https://www.figma.com/file/L28EaSmR2dMJyNdGlts370/PingPingPong?type=design&node-id=0%3A1&mode=design&t=WYnCny3CH3vcYPMH-1
