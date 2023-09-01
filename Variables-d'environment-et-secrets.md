@@ -15,5 +15,5 @@ DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
 
 FORTYTWO_APP_ID=u-s4t2ud-477174292bc9c3186b59c4aa67c9e6ab4b01a91fbb090513707b26c6e3f90378
 FORTYTWO_APP_SECRET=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
-FORTYTWO_APP_CALLBACK_URL=https://localhost:3000/auth/42/callback
+FORTYTWO_APP_CALLBACK_URL=http://localhost:3000/auth/42/callback
 ``` 
