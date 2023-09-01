@@ -22,10 +22,10 @@ FORTYTWO_APP_CALLBACK_URL=https://localhost:3000/auth/42/callback
 
 ```
 uid
-u-s4t2ud-0603e43ba720c50d6f926cd41d47911dd939318f04cdb009af4c8ff655c662cd
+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
 
 secret
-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
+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
 
 redirect url
 https://api.intra.42.fr/oauth/authorize?client_id=u-s4t2ud-0603e43ba720c50d6f926cd41d47911dd939318f04cdb009af4c8ff655c662cd&redirect_uri=http%3A%2F%2Flocalhost%2Fauth%2F42%2Fcallback2&response_type=code
