@@ -21,7 +21,7 @@ DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
 
 JWT_SECRET=ouioui
 
-REACT_APP_GITHUB_LINK=https://github.com/AntoineA67/ft_transcendence
+GITHUB_LINK=https://github.com/AntoineA67/ft_transcendence
 
 ``` 
 
