@@ -5,11 +5,12 @@ ENV=dev
 ENVPATH=.
 APP_NAME=pingpanpong
 
+
 REACT_APP_FRONTEND_URL=http://localhost:3000
 REACT_APP_BACKEND_URL=http://localhost:4000
 
 FORTYTWO_APP_SECRET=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
-FORTYTWO_APP_ID=u-s4t2ud-16e75bcaae006947035fb2b47a6108f83096b34b0d7806e3877263d877f74328
+REACT_APP_FORTYTWO_APP_ID=u-s4t2ud-16e75bcaae006947035fb2b47a6108f83096b34b0d7806e3877263d877f74328
 
 POSTGRES_HOST=db
 POSTGRES_PORT=5432
@@ -21,7 +22,8 @@ DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
 
 JWT_SECRET=ouioui
 
-GITHUB_LINK=https://github.com/AntoineA67/ft_transcendence
+REACT_APP_GITHUB_LINK=https://github.com/AntoineA67/ft_transcendence
+
 
 ``` 
 
