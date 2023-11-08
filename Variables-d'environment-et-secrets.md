@@ -54,3 +54,30 @@ REACT_APP_GITHUB_LINK=https://github.com/AntoineA67/ft_transcendence
 
 ```
 
+Digital Ocean
+```
+ENV=dev
+ENVPATH=.
+APP_NAME=pingpanpong
+
+
+REACT_APP_FRONTEND_URL=http://pingpangpong.ddns.net
+REACT_APP_BACKEND_URL=http://pingpangpong.ddns.net/api
+
+REACT_APP_FORTYTWO_APP_ID=u-s4t2ud-54839d357a84cd0294eb2bd9e4df6d1dc81ddcefbf05e87cc0075626ecfad27f
+FORTYTWO_APP_SECRET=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
+
+POSTGRES_HOST=db
+POSTGRES_PORT=5432
+POSTGRES_USERNAME=postgres
+POSTGRES_PASSWORD=db-frknz
+POSTGRES_NAME=transcendence
+
+DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
+
+JWT_SECRET=ouioui
+
+REACT_APP_GITHUB_LINK=https://github.com/AntoineA67/ft_transcendence
+
+```
+
