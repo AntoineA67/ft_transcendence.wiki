@@ -41,3 +41,29 @@ docker-compose :
       - backend
       - frontend
 ```
+
+makefile : 
+```
+dev :
+	@echo "${GREEN}> Image building 🎉${END}"
+	@docker compose --env-file ./srcs/.env -f ./srcs/docker-compose.yml build
+	@echo "${GREEN}> Turning up images 🎉${END}"
+	@docker compose -f ./srcs/docker-compose.yml up -d
+	@sleep 5
+	@success=false; \
+	for i in $$(seq 1 ${RETRIES}); do \
+		if curl -f http://localhost:8080/ > /dev/null 2>&1; then \
+			success=true; \
+			break; \
+		else \
+			echo "${BLUE}Health check failed (Attempt $$i of ${RETRIES})${END}"; \
+			sleep 5; \
+		fi; \
+	done; \
+	if $$success; then \
+		echo "${GREEN}> Up and Running 🎉${END}"; \
+	else \
+		echo "${RED}Health check failed after ${RETRIES} attempts.${END}"; \
+		exit 1; \
+	fi
+```
