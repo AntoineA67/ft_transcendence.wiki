@@ -67,3 +67,11 @@ dev :
 		exit 1; \
 	fi
 ```
+
+default (proxy) : 
+```
+    #listen 443 ssl;
+
+    #ssl_certificate /etc/letsencrypt/fullchain.pem;
+    #ssl_certificate_key /etc/letsencrypt/privkey.pem;
+```
