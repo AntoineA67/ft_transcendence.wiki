@@ -1,6 +1,6 @@
 .env : 
 ```
-ENV=dev
+ENV=prod
 APP_NAME=pingpanpong
 
 REACT_APP_FRONTEND_URL=http://localhost:8080
