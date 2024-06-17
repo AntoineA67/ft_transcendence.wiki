@@ -16,12 +16,12 @@ FORTYTWO_APP_SECRET=<secret>
 POSTGRES_HOST=db
 POSTGRES_PORT=5432
 POSTGRES_USERNAME=postgres
-POSTGRES_PASSWORD=db-frknz
+POSTGRES_PASSWORD=<secret>
 POSTGRES_NAME=transcendence
 
-DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
+DATABASE_URL=postgresql://postgres:<secret>@db:5432/transcendence
 
-JWT_SECRET=ouioui
+JWT_SECRET=<secret>
 
 REACT_APP_GITHUB_LINK=https://github.com/
 
@@ -42,12 +42,12 @@ FORTYTWO_APP_SECRET=<secret>
 POSTGRES_HOST=db
 POSTGRES_PORT=5432
 POSTGRES_USERNAME=postgres
-POSTGRES_PASSWORD=db-frknz
+POSTGRES_PASSWORD=<secret>
 POSTGRES_NAME=transcendence
 
-DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
+DATABASE_URL=postgresql://postgres:<secret>@db:5432/transcendence
 
-JWT_SECRET=ouioui
+JWT_SECRET=<secret>
 
 REACT_APP_GITHUB_LINK=https://github.com/
 
@@ -69,10 +69,10 @@ FORTYTWO_APP_SECRET=<secret>
 POSTGRES_HOST=db
 POSTGRES_PORT=5432
 POSTGRES_USERNAME=postgres
-POSTGRES_PASSWORD=db-frknz
+POSTGRES_PASSWORD=<secret>
 POSTGRES_NAME=transcendence
 
-DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
+DATABASE_URL=postgresql://postgres:<secret>@db:5432/transcendence
 
 JWT_SECRET=<secret>
 
