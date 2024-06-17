@@ -15,7 +15,7 @@ POSTGRES_USERNAME=postgres
 POSTGRES_PASSWORD=<secret>
 POSTGRES_NAME=transcendence
 
-DATABASE_URL=postgresql://postgres:db-frknz@db:5432/transcendence
+DATABASE_URL=postgresql://postgres:<secret>@db:5432/transcendence
 
 JWT_SECRET=<secret>
 
